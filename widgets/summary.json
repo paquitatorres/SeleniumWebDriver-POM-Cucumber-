@@ -10,11 +10,11 @@
     "total" : 5
   },
   "time" : {
-    "start" : 1793117900356,
-    "stop" : 1793117903882,
-    "duration" : 3526,
-    "minDuration" : 199,
-    "maxDuration" : 2683,
-    "sumDuration" : 3491
+    "start" : 1793729922600,
+    "stop" : 1793729926473,
+    "duration" : 3873,
+    "minDuration" : 202,
+    "maxDuration" : 3015,
+    "sumDuration" : 3835
   }
 }
