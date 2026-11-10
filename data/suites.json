@@ -5,13 +5,13 @@
     "name" : "Validación del flujo de compra",
     "children" : [ {
       "name" : "Compra exitosa con usuario registrado",
-      "uid" : "4f4b89769b64910d",
+      "uid" : "4edc4e9ac98073f",
       "parentUid" : "98ee544a885f8d6cdedebb57f72789bf",
       "status" : "broken",
       "time" : {
-        "start" : 1793729922600,
-        "stop" : 1793729925615,
-        "duration" : 3015
+        "start" : 1794335519760,
+        "stop" : 1794335521288,
+        "duration" : 1528
       },
       "flaky" : false,
       "newFailed" : false,
@@ -22,13 +22,13 @@
     "name" : "Filtrado y ordenamiento de productos",
     "children" : [ {
       "name" : "Filtrar por categoría y ordenar por precio descendente",
-      "uid" : "e28d2c9591610c77",
+      "uid" : "745cbc409852f740",
       "parentUid" : "4b0697206d5bbcb5edda6bf09435ade3",
       "status" : "broken",
       "time" : {
-        "start" : 1793729925635,
-        "stop" : 1793729925842,
-        "duration" : 207
+        "start" : 1794335521303,
+        "stop" : 1794335521499,
+        "duration" : 196
       },
       "flaky" : false,
       "newFailed" : false,
@@ -39,39 +39,39 @@
     "name" : "Autenticación de usuario",
     "children" : [ {
       "name" : "Inicio de sesión exitoso con credenciales válidas",
-      "uid" : "2d1f1de73fbfaf0b",
+      "uid" : "9d05eb435777da40",
       "parentUid" : "88a986e60cd3f5e4fda14c0efa94c327",
       "status" : "broken",
       "time" : {
-        "start" : 1793729925851,
-        "stop" : 1793729926057,
-        "duration" : 206
+        "start" : 1794335521506,
+        "stop" : 1794335521754,
+        "duration" : 248
       },
       "flaky" : false,
       "newFailed" : false,
       "parameters" : [ ]
     }, {
       "name" : "Error al iniciar sesión con credenciales inválidas",
-      "uid" : "92ad1f61ddc5c468",
+      "uid" : "7c2a08a5b9968165",
       "parentUid" : "88a986e60cd3f5e4fda14c0efa94c327",
       "status" : "broken",
       "time" : {
-        "start" : 1793729926061,
-        "stop" : 1793729926266,
-        "duration" : 205
+        "start" : 1794335521759,
+        "stop" : 1794335521951,
+        "duration" : 192
       },
       "flaky" : false,
       "newFailed" : false,
       "parameters" : [ "correo incorrecto", "welcome01", "fake@practicesoftwaretesting.com" ]
     }, {
       "name" : "Error al iniciar sesión con credenciales inválidas",
-      "uid" : "eba98eed0848e48e",
+      "uid" : "4b03c3d3dccdf0",
       "parentUid" : "88a986e60cd3f5e4fda14c0efa94c327",
       "status" : "broken",
       "time" : {
-        "start" : 1793729926271,
-        "stop" : 1793729926473,
-        "duration" : 202
+        "start" : 1794335521954,
+        "stop" : 1794335522145,
+        "duration" : 191
       },
       "flaky" : false,
       "newFailed" : false,
